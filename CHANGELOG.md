@@ -2,6 +2,14 @@
 
 Lo más reciente arriba. Formato en `ia/PROTOCOLO.md`, sección 3.
 
+## 2026-12-14 · Post del cierre como Enlace Universitario Banxico publicado
+- Agente: Claude Code (sesión en la nube)
+- Solicitud: Emi, 14/12/2026, en el chat de Claude Code: un post para LinkedIn con su reconocimiento EUB 2026 y un correo breve de agradecimiento a Banxico Educa; después, el enlace del post ya publicado y dos puntos más para el correo.
+- Cambios: pieza `2026-W51-eub` (pilar carrera) redactada solo con hechos de los correos de Banxico Educa y de sus posts anteriores. Emi la publicó desde su cuenta el 14/12 a las 18:10 con cambios propios: quitó la pregunta final y los hashtags y subió la constancia como documento PDF de 1 página. Se guardó el texto tal como salió, se aprobó con huella aa1d32634cff y se anotó con `publicado`. Registrada en el panel de redes (clave `2026-W51-eub`). El correo de agradecimiento quedó como borrador en su Gmail, sin enviar: no forma parte de este repositorio.
+- Archivos: `cuenta/publicados.jsonl`, `red/estado.json` y este registro.
+- Verificación: `revisar --contra-x` → sin errores; post leído en LinkedIn con la sesión de Emi; `python3 ia/verificar.py ci` → aprobado.
+- Pendiente: métricas a los 7 días (21/12); enlaces de los posts del mapa (18/11) y de The Economist (19/11).
+
 ## 2026-11-19 · Posts del mapa y de The Economist salieron; métricas del video
 - Agente: Claude Code (sesión en la nube)
 - Solicitud: tareas programadas por esta sesión para revisar lo publicado.
