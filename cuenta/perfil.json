@@ -102,7 +102,7 @@
       "bloquea": "filtro de nombres"
     }
   ],
-  "actualizado": "2026-11-13",
+  "actualizado": "2026-12-30",
   "presentacion": {
     "fecha": "2026-11-13",
     "texto": "«soy abogado y estudio una maestría en alta dirección»; tono de marca personal, no de currículum; tono fuerte permitido sin cosas ilegales; frase guía «la IA reemplaza tareas, no criterio»; empezó «full IA» el 07/11/2026; tiene foto profesional; con empresas, primero prestigio y después empleo",
@@ -128,5 +128,6 @@
     "sello_automatico_en_main": true,
     "metricas_publicas": true
   },
-  "perfil_decision": "Emi, 13/11/2026: no mover titular, Acerca de ni experiencia; destacados: lo pensará"
+  "perfil_decision": "Emi, 13/11/2026: no mover titular, Acerca de ni experiencia; destacados: lo pensará",
+  "portada_decision": "Emi, 30/12/2026: «no me muevas la portada, no me gustó esa». La portada actual se queda; no proponer otra salvo que él la pida."
 }

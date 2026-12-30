@@ -2,6 +2,15 @@
 
 Lo más reciente arriba. Formato en `ia/PROTOCOLO.md`, sección 3.
 
+## 2026-12-30 · Revisión del perfil y diez publicaciones borradas por orden de Emi
+- Agente: Claude Code (sesión en la nube)
+- Solicitud: Emi, 30/12/2026, en el chat de Claude Code: revisar su LinkedIn «post por post», «elimina aquellos post cero que ver, que me hagan ver mal, ejemplo uno que hice con IA acerca de los sticker» y razonar cómo mejorar el perfil y la descripción. Durante el trabajo: «no me muevas la portada, no me gustó esa».
+- Cambios: se leyeron las 38 publicaciones (25 propias y 13 compartidas) y todo el perfil. Se respaldaron texto e imágenes visibles en `cuenta/privado/` (no se sube). Tres revisiones independientes y una verificación coincidieron en diez que no van y se borraron en LinkedIn con su sesión, una por una: la de los stickers, la de multas de tránsito, el aviso automático de un curso de LinkedIn Learning y siete compartidas de otros sin comentario suyo (siglas en inglés, carta poder, dos de consejos de empleo, dos de derecho de otro país y una frase del día). No se editó el perfil ni la portada. Las demás dudas y los textos nuevos esperan su respuesta en el chat.
+- Dato para lo pendiente del 19/11: enlaces de los posts del mapa (`https://www.linkedin.com/feed/update/urn:li:activity:7528827066960695296/`, 18/11 8:30, 93 impresiones) y de The Economist (`https://www.linkedin.com/feed/update/urn:li:activity:7529193260431441920/`, 19/11 8:45, 113 impresiones).
+- Archivos: `cuenta/perfil.json`, `red/estado.json` y este registro.
+- Verificación: LinkedIn confirmó cada borrado y la tarjeta desapareció. La relectura completa de la actividad quedó sin terminar, porque LinkedIn redirige a una página de error al bajar rápido. `python3 ia/verificar.py ci` → aprobado.
+- Pendiente: respuestas de Emi; anotar mapa y The Economist con `publicado`; revisión semanal de fuentes vencida; corregir los posts del 13 y 16/11, porque Hacienda publicó los sectores en el DOF del 27/11 (Acuerdo 177/2026).
+
 ## 2026-12-14 · Post del cierre como Enlace Universitario Banxico publicado
 - Agente: Claude Code (sesión en la nube)
 - Solicitud: Emi, 14/12/2026, en el chat de Claude Code: un post para LinkedIn con su reconocimiento EUB 2026 y un correo breve de agradecimiento a Banxico Educa; después, el enlace del post ya publicado y dos puntos más para el correo.
