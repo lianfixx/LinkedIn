@@ -2,6 +2,14 @@
 
 Lo más reciente arriba. Formato en `ia/PROTOCOLO.md`, sección 3.
 
+## 2026-12-31 · Catorce aptitudes fuera del perfil
+- Agente: Claude Code (sesión en la nube)
+- Solicitud: Emi, en el chat de Claude Code: sí a quitar las 14 aptitudes de programación, datos y mercadotecnia; no a mover los destacados; la foto la manda él.
+- Cambios: en LinkedIn, con su sesión, se quitaron Python, Java, Julia, Scala en Spark, Programación, Desarrollo de software, Bases de datos, Ciencia de datos, Gestión de Riesgos y Ciencia de Datos, Matemáticas Avanzadas, Modelo computacional, y Desarrollo, Segmentación y Análisis de audiencias. Quedan 30. Los destacados no se tocan por decisión suya.
+- Archivos: `cuenta/perfil.json`, `red/estado.json` y este registro.
+- Verificación: lista de aptitudes releída en el perfil (30 de 44, sin ninguna de las 14); `python3 ia/verificar.py ci` → aprobado.
+- Pendiente: foto real de Emi; publicaciones dudosas y las nueve por corregir.
+
 ## 2026-12-30 · «Acerca de» nuevo en el perfil
 - Agente: Claude Code (sesión en la nube)
 - Solicitud: Emi, 30/12/2026, en el chat de Claude Code: «me gusta la otra versión», al elegir entre dos textos para el «Acerca de».

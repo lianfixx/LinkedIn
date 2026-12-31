@@ -102,7 +102,7 @@
       "bloquea": "filtro de nombres"
     }
   ],
-  "actualizado": "2026-12-30",
+  "actualizado": "2026-12-31",
   "presentacion": {
     "fecha": "2026-11-13",
     "texto": "«soy abogado y estudio una maestría en alta dirección»; tono de marca personal, no de currículum; tono fuerte permitido sin cosas ilegales; frase guía «la IA reemplaza tareas, no criterio»; empezó «full IA» el 07/11/2026; tiene foto profesional; con empresas, primero prestigio y después empleo",
@@ -139,5 +139,6 @@
     "fecha": "2026-12-30",
     "texto": "Soy Licenciado en Derecho y estudio la Maestría en Alta Dirección.\n\nHe trabajado en litigio y contratos desde la carrera, y busco comprender cada asunto a fondo. Me interesan lo corporativo, lo fiscal y lo laboral.\n\nUso inteligencia artificial para trabajar con más orden y verifico todo antes de entregarlo.",
     "fuente": "elegido por Emi y releído en LinkedIn"
-  }
+  },
+  "destacados_decision": "Emi, 30/12/2026: no mover los destacados."
 }
