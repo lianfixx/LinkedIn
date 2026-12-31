@@ -2,6 +2,14 @@
 
 Lo más reciente arriba. Formato en `ia/PROTOCOLO.md`, sección 3.
 
+## 2026-12-30 · «Acerca de» nuevo en el perfil
+- Agente: Claude Code (sesión en la nube)
+- Solicitud: Emi, 30/12/2026, en el chat de Claude Code: «me gusta la otra versión», al elegir entre dos textos para el «Acerca de».
+- Cambios: en LinkedIn, con su sesión, se reemplazó el «Acerca de» por el que eligió (tres párrafos cortos: formación, experiencia e intereses, y cómo usa la inteligencia artificial). Salen Enlace Universitario Banxico 2026 como cargo vigente y MILLA ABOGADOS. El texto queda en `cuenta/perfil.json`, porque ya es público.
+- Archivos: `cuenta/perfil.json`, `red/estado.json` y este registro.
+- Verificación: «Acerca de» y titular releídos en el perfil después de guardar; `python3 ia/verificar.py ci` → aprobado.
+- Pendiente: foto (la actual trae una marca de agua), aptitudes que no corresponden, destacados y publicaciones dudosas o por corregir.
+
 ## 2026-12-30 · Titular nuevo en el perfil
 - Agente: Claude Code (sesión en la nube)
 - Solicitud: Emi, 30/12/2026, en el chat de Claude Code: «Me quedo con el titular B», y pedir otra versión de dos frases del «Acerca de».
