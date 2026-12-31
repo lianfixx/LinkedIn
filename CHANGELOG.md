@@ -2,6 +2,14 @@
 
 Lo más reciente arriba. Formato en `ia/PROTOCOLO.md`, sección 3.
 
+## 2026-12-30 · Titular nuevo en el perfil
+- Agente: Claude Code (sesión en la nube)
+- Solicitud: Emi, 30/12/2026, en el chat de Claude Code: «Me quedo con el titular B», y pedir otra versión de dos frases del «Acerca de».
+- Cambios: en LinkedIn, con su sesión, el titular pasó de «Abogado en Formación | Enlace Universitario Banxico 2026» a «Licenciado en Derecho y maestrante en Alta Dirección» (elección suya, avisado de que sigue en titulación). El «Acerca de» no se tocó: espera su sí al texto exacto. En `cuenta/voz.md` queda su corrección de estilo.
+- Archivos: `cuenta/perfil.json`, `cuenta/voz.md`, `red/estado.json` y este registro.
+- Verificación: titular releído en el perfil después de guardar; `python3 ia/verificar.py ci` → aprobado.
+- Pendiente: sí de Emi al «Acerca de»; foto, aptitudes y publicaciones dudosas.
+
 ## 2026-12-30 · Perfil sin servicio social; decisiones de Emi sobre partidos y titular
 - Agente: Claude Code (sesión en la nube)
 - Solicitud: Emi, 30/12/2026, en el chat de Claude Code: «Déja lo de Licenciado en Derecho, quita los partidos políticos, quita lo del Servicio Social en Linkedin» y pedir un titular y un «Acerca de» breves y minimalistas; después, «la dos no la quites» (la publicación de la visita guiada de octubre de 2025).

@@ -129,5 +129,10 @@
     "metricas_publicas": true
   },
   "perfil_decision": "Emi, 30/12/2026: mejorar titular y Acerca de (breves y minimalistas, con su sí al texto exacto); se queda «Licenciado en Derecho»; sin partidos políticos ni servicio social; portada sin cambios. Reemplaza la decisión del 13/11/2026 de no mover el perfil.",
-  "portada_decision": "Emi, 30/12/2026: «no me muevas la portada, no me gustó esa». La portada actual se queda; no proponer otra salvo que él la pida."
+  "portada_decision": "Emi, 30/12/2026: «no me muevas la portada, no me gustó esa». La portada actual se queda; no proponer otra salvo que él la pida.",
+  "titular_vigente": {
+    "fecha": "2026-12-30",
+    "texto": "Licenciado en Derecho y maestrante en Alta Dirección",
+    "fuente": "elegido por Emi y releído en LinkedIn"
+  }
 }
