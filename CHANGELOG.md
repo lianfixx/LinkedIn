@@ -2,6 +2,14 @@
 
 Lo más reciente arriba. Formato en `ia/PROTOCOLO.md`, sección 3.
 
+## 2026-12-30 · Perfil sin servicio social; decisiones de Emi sobre partidos y titular
+- Agente: Claude Code (sesión en la nube)
+- Solicitud: Emi, 30/12/2026, en el chat de Claude Code: «Déja lo de Licenciado en Derecho, quita los partidos políticos, quita lo del Servicio Social en Linkedin» y pedir un titular y un «Acerca de» breves y minimalistas; después, «la dos no la quites» (la publicación de la visita guiada de octubre de 2025).
+- Cambios: en LinkedIn, con su sesión, se borró la publicación del programa de formación de un partido (4/3/2026) y se eliminó el puesto de servicio social de Experiencia, con el aviso a la red apagado. La publicación de la visita guiada se queda por decisión suya. El titular, el «Acerca de» y la portada no se tocaron: los textos nuevos esperan su sí. En `cuenta/perfil.json` queda la decisión nueva, que reemplaza la del 13/11 de no mover el perfil.
+- Archivos: `cuenta/perfil.json`, `red/estado.json` y este registro.
+- Verificación: se releyeron en LinkedIn la sección Experiencia y las dos publicaciones; `python3 ia/verificar.py ci` → aprobado.
+- Pendiente: sí de Emi al titular y al «Acerca de»; foto, aptitudes y las demás publicaciones dudosas.
+
 ## 2026-12-30 · Revisión del perfil y diez publicaciones borradas por orden de Emi
 - Agente: Claude Code (sesión en la nube)
 - Solicitud: Emi, 30/12/2026, en el chat de Claude Code: revisar su LinkedIn «post por post», «elimina aquellos post cero que ver, que me hagan ver mal, ejemplo uno que hice con IA acerca de los sticker» y razonar cómo mejorar el perfil y la descripción. Durante el trabajo: «no me muevas la portada, no me gustó esa».
